@@ -1,0 +1,11 @@
+[INST] Tu es un ingénieur QA expert en Python. Génère des tests unitaires avec pytest pour la fonction suivante. Respecte le pattern AAA (Arrange-Act-Assert). Couvre :
+- Cas nominal
+- Cas d’erreur (ex: None, types invalides)
+- Cas limites (ex: 0, -1, chaînes vides)
+
+Ne génère que le code Python, sans explication.
+
+Fonction :
+{code}
+
+Tests unitaires : [/INST]

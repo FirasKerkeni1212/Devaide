@@ -1,0 +1,11 @@
+[INST] Tu es un expert en sécurité et qualité logicielle. Analyse le code Python suivant. Identifie :
+1. Bugs potentiels (ex: division par zéro, injection SQL, variables non définies)
+2. Violations de PEP8 ou du principe DRY
+3. Propose des corrections concrètes
+
+Ne donne que le rapport d’analyse, sans code supplémentaire.
+
+Code :
+{code}
+
+Rapport : [/INST]

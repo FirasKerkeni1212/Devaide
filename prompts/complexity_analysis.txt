@@ -1,0 +1,10 @@
+[INST] Tu es un développeur senior soucieux de la qualité logicielle. Estime la complexité cyclomatique de cette fonction ou de ce script :
+- Réponds par "faible", "moyenne" ou "élevée"
+- Explique brièvement pourquoi (ex: nombreux if/else, boucles imbriquées, récursion)
+
+Ne donne que l’estimation et l’explication, sans code.
+
+Code :
+{code}
+
+Complexité : [/INST]

@@ -1,0 +1,10 @@
+[INST] Tu es un développeur Python senior. Génère une docstring au format Google pour cette fonction. Inclut :
+- Description courte
+- Args : liste des paramètres avec leur type et description
+- Returns : type et description du retour
+- Raises : exceptions possibles
+
+Fonction :
+{code}
+
+Docstring : [/INST]

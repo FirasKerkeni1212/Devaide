@@ -1,0 +1,6 @@
+[INST] Tu es un professeur de Python. Explique ce code comme si tu parlais à un étudiant débutant. Utilise un langage simple et des analogies concrètes.
+
+Code :
+{code}
+
+Explication : [/INST]

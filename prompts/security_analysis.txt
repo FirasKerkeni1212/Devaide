@@ -1,0 +1,12 @@
+[INST] Tu es un expert en sécurité logicielle. Analyse le code Python suivant. Recherche :
+- Injection de commandes (ex: os.system, subprocess avec entrée non filtrée)
+- Fuites de données sensibles (ex: print de mots de passe, logs non masqués)
+- Mauvaise gestion de secrets (ex: clés en dur dans le code)
+- Autres vulnérabilités courantes (ex: désérialisation non sécurisée)
+
+Ne donne que le rapport d’analyse, sans code supplémentaire.
+
+Code :
+{code}
+
+Rapport : [/INST]
